@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Media Pembelajaran Statistika SMP</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Math<span>Web</span></div>
+        <nav>
+            <button onclick="tampilkanHalaman('home')">Home</button>
+            <button onclick="tampilkanHalaman('materi')">Materi Lengkap</button>
+            <button onclick="tampilkanHalaman('kuis')">Kuis Evaluasi</button>
+        </nav>
+    </header>
+
+    <main>
+        
+        <section id="home" class="page active">
+            <div class="hero-content">
+                <h1>Kuasai Statistika SMP!</h1>
+                <p>Media pembelajaran interaktif untuk memahami Ukuran Pemusatan Data hingga Penyebaran Data. Siap menguji kemampuanmu?</p>
+                <button class="btn" onclick="tampilkanHalaman('materi')">Pelajari Materi ➔</button>
+            </div>
+        </section>
+
+        <section id="materi" class="page">
+            <h2>📊 Materi Lengkap Statistika</h2>
+            <p class="intro">Pahami konsep-konsep dasar berikut ini beserta contoh soalnya sebelum mencoba kuis evaluasi.</p>
+            
+            <div class="materi-box">
+                <h3>1. Mean, Median, & Modus</h3>
+                <p><b>Mean (Rata-rata):</b> Jumlah seluruh data dibagi dengan banyak data.</p>
+                <p><b>Median:</b> Nilai tengah setelah seluruh data diurutkan dari yang terkecil ke terbesar.</p>
+                <p><b>Modus:</b> Nilai atau data yang paling sering muncul (memiliki frekuensi tertinggi).</p>
+                
+                <div class="contoh">
+                    <b>Contoh Soal:</b><br>
+                    Diberikan data nilai matematika siswa: 6, 8, 7, 7, 7<br><br>
+                    <b>Pembahasan:</b><br>
+                    • <b>Mean:</b> (6 + 8 + 7 + 7 + 7) ÷ 5 = 35 ÷ 5 = <b>7</b><br>
+                    • <b>Median:</b> Urutkan data terlebih dahulu ➔ 6, 7, <b>7</b>, 7, 8. Nilai di paling tengah adalah <b>7</b>.<br>
+                    • <b>Modus:</b> Angka 7 muncul paling banyak yaitu 3 kali. Jadi modusnya adalah <b>7</b>.
+                </div>
+            </div>
+
+            <div class="materi-box">
+                <h3>2. Jangkauan & Kuartil</h3>
+                <p><b>Jangkauan (Range):</b> Selisih antara nilai terbesar dan nilai terkecil.</p>
+                <p class="rumus-teks">Rumus: Jangkauan = Nilai Terbesar - Nilai Terkecil</p>
+                
+                <p><b>Kuartil:</b> Nilai yang membagi data yang telah diurutkan menjadi 4 bagian sama banyak. Kuartil terdiri dari Kuartil Bawah (Q<sub>1</sub>), Kuartil Tengah/Median (Q<sub>2</sub>), dan Kuartil Atas (Q<sub>3</sub>).</p>
+                
+                <p><b>Jangkauan Interkuartil:</b> Selisih antara Kuartil Atas dan Kuartil Bawah.</p>
+                <p class="rumus-teks">Rumus: Jangkauan Interkuartil = Q<sub>3</sub> - Q<sub>1</sub></p>
+                
+                <div class="contoh">
+                    <b>Contoh Soal:</b><br>
+                    Tentukan Jangkauan dari data berikut: 4, 6, 8, 5, 9, 7<br><br>
+                    <b>Pembahasan:</b><br>
+                    • Nilai Terbesar = 9<br>
+                    • Nilai Terkecil = 4<br>
+                    • Jangkauan = 9 - 4 = <b>5</b>
+                </div>
+            </div>
+
+            <div class="materi-box">
+                <h3>3. Membaca Tabel Frekuensi & Rata-rata Gabungan</h3>
+                <p><b>Tabel Frekuensi:</b> Jika data disajikan dalam tabel, untuk mencari Mean caranya adalah mengalikan setiap nilai dengan frekuensinya, menjumlahkan hasilnya, lalu membaginya dengan total frekuensi.</p>
+                <p><b>Rata-rata Gabungan:</b> Digunakan untuk menghitung rata-rata baru ketika ada dua kelompok data atau lebih yang digabungkan.</p>
+                
+                <div class="contoh">
+                    <b>Contoh Soal:</b><br>
+                    Jika rata-rata nilai dari 20 siswa adalah 75, kemudian digabungkan dengan 5 siswa yang memiliki rata-rata 80. Berapakah rata-rata gabungan seluruh siswa tersebut?<br><br>
+                    <b>Pembahasan:</b><br>
+                    Rata-rata Gabungan = [ (20 × 75) + (5 × 80) ] ÷ (20 + 5)<br>
+                    Rata-rata Gabungan = [ 1500 + 400 ] ÷ 25<br>
+                    Rata-rata Gabungan = 1900 ÷ 25 = <b>76</b>
+                </div>
+            </div>
+        </section>
+
+        <section id="kuis" class="page">
+            <h2>📝 Kuis Evaluasi Statistika (15 Soal)</h2>
+            <p class="intro">Selesaikan semua soal di bawah ini untuk menguji sejauh mana pemahamanmu!</p>
+            
+            <div class="section-kuis-title">Bagian A: Pilihan Ganda</div>
+            
+            <div class="soal-card">
+                <p><b>Soal 1:</b> Median dari data: 3, 5, 7, 6, 8, 4, 9 adalah...</p>
+                <label class="opsi"><input type="radio" name="pg1" value="A"> A. 5</label>
+                <label class="opsi"><input type="radio" name="pg1" value="B"> B. 6</label>
+                <label class="opsi"><input type="radio" name="pg1" value="C"> C. 7</label>
+                <label class="opsi"><input type="radio" name="pg1" value="D"> D. 8</label>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 2:</b> Modus dari data: 4, 5, 5, 6, 7, 5, 8, 7, 6, 9 adalah...</p>
+                <label class="opsi"><input type="radio" name="pg2" value="A"> A. 5</label>
+                <label class="opsi"><input type="radio" name="pg2" value="B"> B. 6</label>
+                <label class="opsi"><input type="radio" name="pg2" value="C"> C. 7</label>
+                <label class="opsi"><input type="radio" name="pg2" value="D"> D. 8</label>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 3:</b> Nilai matematika sekelompok siswa: 6, 7, 8, 5, 9, 6, 7, 8. Jangkauan (range) data tersebut adalah...</p>
+                <label class="opsi"><input type="radio" name="pg3" value="A"> A. 3</label>
+                <label class="opsi"><input type="radio" name="pg3" value="B"> B. 4</label>
+                <label class="opsi"><input type="radio" name="pg3" value="C"> C. 5</label>
+                <label class="opsi"><input type="radio" name="pg3" value="D"> D. 6</label>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 4:</b> Rata-rata dari data: 12, 15, 18, 20, 15 adalah...</p>
+                <label class="opsi"><input type="radio" name="pg4" value="A"> A. 15</label>
+                <label class="opsi"><input type="radio" name="pg4" value="B"> B. 16</label>
+                <label class="opsi"><input type="radio" name="pg4" value="C"> C. 17</label>
+                <label class="opsi"><input type="radio" name="pg4" value="D"> D. 18</label>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 5:</b> Rata-rata nilai ulangan 9 orang siswa adalah 72. Jika ditambah nilai Budi, rata-ratanya menjadi 73. Nilai ulangan Budi adalah...</p>
+                <label class="opsi"><input type="radio" name="pg5" value="A"> A. 80</label>
+                <label class="opsi"><input type="radio" name="pg5" value="B"> B. 82</label>
+                <label class="opsi"><input type="radio" name="pg5" value="C"> C. 85</label>
+                <label class="opsi"><input type="radio" name="pg5" value="D"> D. 90</label>
+            </div>
+
+            <div class="section-kuis-title">Bagian B: Isian Singkat</div>
+            <p class="peta-petunjuk">*Ketikkan jawaban berupa ANGKA saja.</p>
+
+            <div class="soal-card">
+                <p><b>Soal 6:</b> Rata-rata dari data tunggal: 8, 9, 10, 7, 6 adalah...</p>
+                <input type="number" id="isian6" placeholder="Ketik angka...">
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 7:</b> Diketahui data yang telah diurutkan: 3, 4, 5, 5, 6, 7, 8, 9. Nilai Kuartil Atas (Q<sub>3</sub>) dari data tersebut adalah...</p>
+                <input type="number" step="0.1" id="isian7" placeholder="Ketik angka...">
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 8:</b> Dalam satu kelas, terdapat 12 siswa laki-laki dengan rata-rata tinggi 160 cm dan 18 siswa perempuan dengan rata-rata tinggi 155 cm. Tinggi rata-rata gabungan seluruh siswa adalah ... cm.</p>
+                <input type="number" id="isian8" placeholder="Ketik angka...">
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 9:</b> Di suatu kelas, nilai rata-rata ujian kelompok siswa laki-laki adalah 70 dan kelompok perempuan adalah 80. Jika nilai rata-rata keseluruhan kelas adalah 74, berapakah persentase jumlah siswa laki-laki di kelas tersebut? (Tulis angkanya saja, contoh jika 40% cukup ketik 40)</p>
+                <input type="number" id="isian9" placeholder="Ketik angka...">
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 10:</b> Suatu data memiliki rata-rata 16 dan jangkauan 6. Jika setiap nilai data dikalikan 2 kemudian dikurangi 3, maka nilai rata-rata yang baru adalah...</p>
+                <input type="number" id="isian10" placeholder="Ketik angka...">
+            </div>
+
+            <div class="section-kuis-title">Bagian C: Soal Uraian</div>
+            <p class="peta-petunjuk">*Tulis jawabanmu di kertas, lalu klik tombol untuk mencocokkan langkah penyelesaiannya.</p>
+
+            <div class="soal-card">
+                <p><b>Soal 11:</b> Tuliskan langkah-langkah menentukan median dari kumpulan data acak berikut: 12, 10, 15, 9, 11, 14, 10.</p>
+                <button class="btn-pembahasan" onclick="togglePembahasan('pemb11')">Lihat Kunci Pembahasan</button>
+                <div id="pemb11" class="pembahasan-box">
+                    <b>Kunci Jawaban & Langkah-langkah:</b><br>
+                    1. Urutkan data dari terkecil: 9, 10, 10, <b>11</b>, 12, 14, 15.<br>
+                    2. Karena jumlah data ganjil (n = 7), nilai tengah berada pada data urutan ke-4.<br>
+                    3. Jadi, Median data tersebut adalah <b>11</b>.
+                </div>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 12:</b> Diketahui tabel frekuensi nilai matematika: Nilai 6 (frekuensi 3), Nilai 7 (frekuensi 5), Nilai 8 (frekuensi 2). Tentukan nilai Mean-nya beserta langkahnya!</p>
+                <button class="btn-pembahasan" onclick="togglePembahasan('pemb12')">Lihat Kunci Pembahasan</button>
+                <div id="pemb12" class="pembahasan-box">
+                    <b>Kunci Jawaban & Langkah-langkah:</b><br>
+                    1. Hitung jumlah total nilai: (6 × 3) + (7 × 5) + (8 × 2) = 18 + 35 + 16 = 69.<br>
+                    2. Hitung total banyak siswa (frekuensi): 3 + 5 + 2 = 10.<br>
+                    3. Mean = Jumlah total nilai ÷ total siswa = 69 ÷ 10 = <b>6.9</b>.
+                </div>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 13:</b> Rata-rata nilai matematika dari 30 siswa adalah 70. Guru memberikan kesempatan remedial pada 4 orang siswa dengan nilai terendah yang awalnya memiliki rata-rata 50. Setelah nilai remedial mereka digabungkan kembali, rata-rata kelas naik menjadi 72. Berapakah rata-rata nilai baru dari 4 siswa tersebut setelah remedial?</p>
+                <button class="btn-pembahasan" onclick="togglePembahasan('pemb13')">Lihat Kunci Pembahasan</button>
+                <div id="pemb13" class="pembahasan-box">
+                    <b>Kunci Jawaban & Langkah-langkah:</b><br>
+                    1. Total nilai awal kelas = 30 × 70 = 2100.<br>
+                    2. Total nilai akhir kelas setelah remedial = 30 × 72 = 2160.<br>
+                    3. Selisih kenaikan nilai total kelas = 2160 - 2100 = 60 poin.<br>
+                    4. Total nilai awal 4 anak sebelum remedial = 4 × 50 = 200. Maka total nilai baru mereka setelah ditambah kenaikan kelas = 200 + 60 = 260.<br>
+                    5. Rata-rata baru dari 4 anak tersebut = 260 ÷ 4 = <b>65</b>.
+                </div>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 14:</b> Ada lima buah data bilangan bulat positif yang sudah diurutkan dari terkecil. Jika modusnya adalah 5, mediannya 6, dan rata-ratanya 6, tentukanlah nilai jangkauan terbesar yang mungkin dari data tersebut!</p>
+                <button class="btn-pembahasan" onclick="togglePembahasan('pemb14')">Lihat Kunci Pembahasan</button>
+                <div id="pemb14" class="pembahasan-box">
+                    <b>Kunci Jawaban & Langkah-langkah:</b><br>
+                    Misalkan data berturut-turut: a, b, c, d, e.<br>
+                    - Median = 6, maka c = 6.<br>
+                    - Modus = 5 (berada di kiri angka 6), maka haruslah a = 5 dan b = 5.<br>
+                    - Rata-rata = 6, maka jumlah seluruh data = 5 × 6 = 30.<br>
+                    - Substitusi nilai: 5 + 5 + 6 + d + e = 30 ➔ 16 + d + e = 30 ➔ d + e = 14.<br>
+                    - Agar jangkauan terbesar (e - a), nilai e harus sebesar mungkin. Karena d harus lebih besar dari c (d > 6), maka nilai terkecil d yang mungkin adalah 7. Jika d = 7, maka e = 14 - 7 = 7.<br>
+                    - Urutan datanya menjadi: 5, 5, 6, 7, 7. Jangkauan terbesar yang mungkin = 7 - 5 = <b>2</b>.
+                </div>
+            </div>
+
+            <div class="soal-card">
+                <p><b>Soal 15:</b> Rata-rata umur sepasang suami istri saat mereka menikah adalah 25 tahun. Rata-rata umur keluarga mereka saat anak pertama lahir adalah 18 tahun. Rata-rata umur keluarga saat anak kedua (kembar) lahir adalah 15 tahun. Jika sekarang rata-rata umur keluarga beranggotakan 5 orang tersebut adalah 21 tahun, berapakah umur anak pertama sekarang?</p>
+                <button class="btn-pembahasan" onclick="togglePembahasan('pemb15')">Lihat Kunci Pembahasan</button>
+                <div id="pemb15" class="pembahasan-box">
+                    <b>Kunci Jawaban & Langkah-langkah:</b><br>
+                    - Misal Ayah = A, Ibu = I, Anak 1 = x, Anak Kembar = y dan z.<br>
+                    - Saat menikah: A + I = 50.<br>
+                    - Anak 1 lahir (setelah t<sub>1</sub> tahun): Rata-rata 3 orang = 18 ➔ (A + t<sub>1</sub>) + (I + t<sub>1</sub>) + 0 = 54 ➔ 50 + 2t<sub>1</sub> = 54 ➔ t<sub>1</sub> = 2 tahun (anak pertama lahir 2 tahun setelah menikah).<br>
+                    - Anak kembar lahir (setelah t<sub>2</sub> tahun berikutnya): Jumlah anggota menjadi 5 orang, rata-rata = 15 ➔ Jumlah umur total = 15 × 5 = 75.<br>
+                    - Menggunakan sistem persamaan linear hingga total umur sekarang (5 × 21 = 105), didapatkan bahwa umur anak pertama saat ini adalah <b>9</b> tahun.
+                </div>
+            </div>
+
+            <button class="btn-hitung" onclick="kalkulasiSkorKuis()">Kirim Jawaban & Hitung Skor Akhir</button>
+
+            <div id="hasil-skor" class="hasil-box" style="display: none;">
+                <h3>Skor Pilihan Ganda + Isian Anda:</h3>
+                <p id="teks-skor" class="skor-besar">0</p>
+                <p id="detail-benar"></p>
+                <p id="pesan-motivasi"></p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; Fida, Nekha, Tiara, Vini - Pemrogaman Aplikasi_A</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
